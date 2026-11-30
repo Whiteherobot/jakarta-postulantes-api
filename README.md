@@ -86,3 +86,7 @@ con el cliente. El repo se llamaba `LataJava`.
 - [@Davesoo](https://github.com/Davesoo)
 
 Licencia MIT.
+
+## Licencia
+
+MIT. Ver [LICENSE](LICENSE).
